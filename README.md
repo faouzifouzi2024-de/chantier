@@ -24,6 +24,27 @@ assets/videos/              clips MP4 verticaux 720x1280, H.264 + AAC, 6 s
 scripts/make_videos.py      générateur des clips (Pillow + ffmpeg)
 ```
 
+## Publication (GitHub Pages)
+
+Le site est publié depuis la branche `main` de ce dépôt :
+
+1. Dépôt : <https://github.com/faouzifouzi2024-de/chantier>
+2. Onglet **Settings → Pages**
+3. Section **Build and deployment** :
+   - **Source** : *Deploy from a branch*
+   - **Branch** : `main` — dossier `/(root)`
+4. **Save** : le site est en ligne sous une minute.
+
+URL publique à transmettre au client :
+
+```
+https://faouzifouzi2024-de.github.io/chantier/
+```
+
+Le site étant 100 % statique (HTML/CSS/JS + MP4), il fonctionne aussi tel quel chez
+n'importe quel hébergeur : Netlify, Vercel, Cloudflare Pages, OVH, ou un simple
+dossier `public_html`.
+
 ## Lancer le site en local
 
 ```bash
