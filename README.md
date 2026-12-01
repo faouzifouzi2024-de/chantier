@@ -29,11 +29,15 @@ scripts/make_videos.py      générateur des clips (Pillow + ffmpeg)
 Le site est publié depuis la branche `main` de ce dépôt :
 
 1. Dépôt : <https://github.com/faouzifouzi2024-de/chantier>
-2. Onglet **Settings → Pages**
+2. Ouvrir directement : <https://github.com/faouzifouzi2024-de/chantier/settings/pages>
 3. Section **Build and deployment** :
    - **Source** : *Deploy from a branch*
    - **Branch** : `main` — dossier `/(root)`
 4. **Save** : le site est en ligne sous une minute.
+
+> L'activation de Pages est la seule étape qui exige votre compte : elle n'est pas
+> accessible depuis le jeton d'automatisation (erreur 403). Aucune autre action n'est
+> nécessaire ensuite — chaque `git push` sur `main` met le site à jour.
 
 URL publique à transmettre au client :
 
