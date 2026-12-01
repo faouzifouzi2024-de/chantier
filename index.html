@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREVENTIS — Prévention BTP : réflexes, formation et vidéos chantier</title>
+<meta name="description" content="PREVENTIS accompagne les entreprises du bâtiment et des travaux publics : conseil en prévention, formations terrain et clips de prévention de 6 secondes. Le réflexe prévention, sur chaque chantier.">
+<meta name="theme-color" content="#060a12">
+<meta property="og:title" content="PREVENTIS — Le réflexe prévention, sur chaque chantier">
+<meta property="og:description" content="Conseil, formation et clips de prévention de 6 secondes pour les professionnels du BTP.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BebasNeue.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/Sora-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scrollBar"></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="header">
+  <div class="shell site-header__inner">
+    <a class="brand" href="#accueil" aria-label="PREVENTIS, retour en haut">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M16 3 4.5 7.2v9.1c0 7 4.8 11.3 11.5 13.2 6.7-1.9 11.5-6.2 11.5-13.2V7.2L16 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="m10.6 16.3 3.7 3.7 7.2-7.6" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand__txt">PREVENTIS<em>prévention BTP</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#approche" data-nav><span>01</span>Notre approche</a></li>
+        <li><a class="nav__link" href="#videos" data-nav><span>02</span>Prévention 6 s</a></li>
+        <li><a class="nav__link" href="#methode" data-nav><span>03</span>Méthode</a></li>
+        <li><a class="nav__link" href="#solutions" data-nav><span>04</span>Nos services</a></li>
+        <li><a class="nav__link" href="#contact" data-nav><span>05</span>Contact</a></li>
+      </ul>
+      <a class="btn btn--amber nav__cta" href="#contact">
+        <span>Diagnostic gratuit</span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="accueil">
+    <div class="hero__media" aria-hidden="true">
+      <img class="hero__img" src="assets/img/hero.jpg" alt="" fetchpriority="high" decoding="async">
+      <span class="hero__veil"></span>
+      <span class="hero__glow" id="heroGlow"></span>
+    </div>
+
+    <div class="shell hero__inner">
+      <p class="hero__eyebrow" data-hero="0">
+        <span class="dot" aria-hidden="true"></span>
+        Organisme de prévention — Bâtiment &amp; Travaux publics
+      </p>
+
+      <h1 class="hero__title">
+        <span class="line"><span data-hero="1">LA PRÉVENTION</span></span>
+        <span class="line"><span data-hero="2">N'EST PAS UN</span></span>
+        <span class="line"><span data-hero="3" class="hero__accent">DISCOURS.</span></span>
+      </h1>
+
+      <p class="hero__lead" data-hero="4">
+        C'est un réflexe. Nous outillons les entreprises du BTP pour qu'il devienne
+        automatique : conseil de terrain, formation des équipes et <strong>clips de
+        prévention de 6 secondes</strong> à diffuser sur vos chantiers.
+      </p>
+
+      <div class="hero__actions" data-hero="5">
+        <a class="btn btn--amber btn--lg" href="#videos">
+          <span>Voir les clips 6 s</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#approche">
+          <span>Notre approche</span>
+        </a>
+      </div>
+
+      <dl class="hero__stats" data-hero="6">
+        <div class="hero__stat">
+          <dt>Entreprises accompagnées</dt>
+          <dd><span class="num" data-count="3240">0</span><i>+</i></dd>
+        </div>
+        <div class="hero__stat">
+          <dt>Compagnons formés</dt>
+          <dd><span class="num" data-count="48500">0</span><i></i></dd>
+        </div>
+        <div class="hero__stat">
+          <dt>Clips de prévention</dt>
+          <dd><span class="num" data-count="6">0</span><i></i></dd>
+        </div>
+      </dl>
+    </div>
+
+    <a class="hero__scroll" href="#approche" aria-label="Défiler vers la suite">
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+      <span>Défiler</span>
+    </a>
+
+    <aside class="hero__card" data-hero="7">
+      <span class="hero__card-tag">Nouveau</span>
+      <p class="hero__card-title">Prévention en 6 secondes</p>
+      <p class="hero__card-txt">6 clips verticaux, muets, prêts à passer en réunion de chantier.</p>
+      <a class="hero__card-link" href="#videos">Découvrir la série
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </aside>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <div class="ticker__row">
+        <span>Casque</span><b>•</b><span>Harnais</span><b>•</b><span>Silice</span><b>•</b><span>Engins</span><b>•</b><span>Électricité</span><b>•</b><span>Manutention</span><b>•</b><span>Échafaudage</span><b>•</b><span>Bruit</span><b>•</b><span>Trous &amp; trémies</span><b>•</b><span>Incendie</span><b>•</b>
+      </div>
+      <div class="ticker__row">
+        <span>Casque</span><b>•</b><span>Harnais</span><b>•</b><span>Silice</span><b>•</b><span>Engins</span><b>•</b><span>Électricité</span><b>•</b><span>Manutention</span><b>•</b><span>Échafaudage</span><b>•</b><span>Bruit</span><b>•</b><span>Trous &amp; trémies</span><b>•</b><span>Incendie</span><b>•</b>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= APPROCHE ================= -->
+  <section class="section section--paper" id="approche">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Notre approche</p>
+        <h2 class="sec-title" data-reveal data-delay="1">
+          La prévention se construit <em>sur le terrain</em>, chaque jour.
+        </h2>
+        <p class="sec-lead" data-reveal data-delay="2">
+          Nous ne vendons pas des classeurs. Nous venons sur vos chantiers, avec vos
+          équipes, pour transformer les règles en gestes — et les gestes en habitude.
+        </p>
+      </div>
+
+      <div class="approach">
+        <div class="approach__media" data-reveal="clip">
+          <figure class="media media--tall" data-parallax="0.06">
+            <img src="assets/img/briefing.jpg" alt="Briefing sécurité du matin autour du plan de chantier" loading="lazy" decoding="async">
+            <figcaption>Briefing matinal — équipe gros œuvre, 12 compagnons</figcaption>
+          </figure>
+          <figure class="media media--small" data-parallax="-0.12">
+            <img src="assets/img/casque.jpg" alt="Compagnon équipé d'un casque, de lunettes et d'un gilet haute visibilité" loading="lazy" decoding="async">
+          </figure>
+          <span class="approach__badge" data-reveal data-delay="3">
+            <b>94 %</b>
+            <span>des équipes formées appliquent le geste juste 3 mois après</span>
+          </span>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar" data-reveal data-tilt data-delay="1">
+            <span class="pillar__num">01</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.6 2.6 4.9-5.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Évaluer le risque réel</h3>
+            <p>Analyse du poste, du mode opératoire et de l'organisation. Un document unique utile, pas décoratif.</p>
+            <span class="pillar__hover" aria-hidden="true"></span>
+          </li>
+          <li class="pillar" data-reveal data-tilt data-delay="2">
+            <span class="pillar__num">02</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 10.6V16c0 1.2 2.5 2.6 5.5 2.6s5.5-1.4 5.5-2.6v-5.4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Former les compagnons</h3>
+            <p>Formations courtes, en situation, avec des supports visuels qui restent en tête : gestes, EPI, coactivité.</p>
+            <span class="pillar__hover" aria-hidden="true"></span>
+          </li>
+          <li class="pillar" data-reveal data-tilt data-delay="3">
+            <span class="pillar__num">03</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.4 7-10V6l-7-3-7 3v5c0 5.6 7 10 7 10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Ancrer les réflexes</h3>
+            <p>Rituels, affichage, clips de 6 secondes : la prévention visible à chaque poste, sans réunion de plus.</p>
+            <span class="pillar__hover" aria-hidden="true"></span>
+          </li>
+          <li class="pillar" data-reveal data-tilt data-delay="4">
+            <span class="pillar__num">04</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Mesurer les progrès</h3>
+            <p>Indicateurs simples, revue trimestrielle : ce qui baisse, ce qui persiste, ce qu'on corrige ensemble.</p>
+            <span class="pillar__hover" aria-hidden="true"></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEOS ================= -->
+  <section class="section section--dark" id="videos">
+    <span class="glow glow--amber" aria-hidden="true"></span>
+    <div class="shell">
+      <div class="sec-head sec-head--split">
+        <div>
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__line"></span>Prévention en 6 secondes</p>
+          <h2 class="sec-title sec-title--light" data-reveal data-delay="1">
+            Six clips. Six risques.<br><em>Zéro excuse.</em>
+          </h2>
+        </div>
+        <div class="sec-head__aside" data-reveal data-delay="2">
+          <p>Format vertical, sous-titré, sans son obligatoire : à passer sur le téléphone,
+          en réunion de chantier ou sur l'écran du bungalow. Un risque, un geste, six secondes.</p>
+          <div class="clips__hint">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Cliquez un clip pour le lire
+          </div>
+        </div>
+      </div>
+
+      <div class="clips" id="clips">
+        <article class="clip" data-reveal data-delay="1">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/casque.mp4"
+            data-poster="assets/img/posters/casque.jpg"
+            data-title="Le casque, pas une option."
+            data-risk="Chute d'objet"
+            aria-label="Lire le clip : Chute d'objet — Le casque, pas une option">
+            <img class="clip__img" src="assets/img/posters/casque.jpg" alt="Clip de prévention sur le port du casque" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">01 — Chute d'objet</span>
+              <span class="clip__title">Le casque, pas une option.</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="clip" data-reveal data-delay="2">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/harnais.mp4"
+            data-poster="assets/img/posters/harnais.jpg"
+            data-title="100 % acroché."
+            data-risk="Travail en hauteur"
+            aria-label="Lire le clip : Travail en hauteur — 100 % acroché">
+            <img class="clip__img" src="assets/img/posters/harnais.jpg" alt="Clip de prévention sur le harnais antichute" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">02 — Travail en hauteur</span>
+              <span class="clip__title">100 % acroché.</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="clip" data-reveal data-delay="3">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/silice.mp4"
+            data-poster="assets/img/posters/silice.jpg"
+            data-title="Masque FFP3 + arrosage."
+            data-risk="Poussières de silice"
+            aria-label="Lire le clip : Poussières de silice — Masque FFP3 et arrosage">
+            <img class="clip__img" src="assets/img/posters/silice.jpg" alt="Clip de prévention sur les poussières de silice" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">03 — Silice cristalline</span>
+              <span class="clip__title">Masque FFP3 + arrosage.</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="clip" data-reveal data-delay="1">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/engins.mp4"
+            data-poster="assets/img/posters/engins.jpg"
+            data-title="Voir et être vu."
+            data-risk="Circulation d'engins"
+            aria-label="Lire le clip : Circulation d'engins — Voir et être vu">
+            <img class="clip__img" src="assets/img/posters/engins.jpg" alt="Clip de prévention sur la circulation des engins" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">04 — Engins</span>
+              <span class="clip__title">Voir et être vu.</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="clip" data-reveal data-delay="2">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/electricite.mp4"
+            data-poster="assets/img/posters/electricite.jpg"
+            data-title="Consigner avant tout."
+            data-risk="Risque électrique"
+            aria-label="Lire le clip : Risque électrique — Consigner avant tout">
+            <img class="clip__img" src="assets/img/posters/electricite.jpg" alt="Clip de prévention sur la consignation électrique" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">05 — Électricité</span>
+              <span class="clip__title">Consigner avant tout.</span>
+            </span>
+          </button>
+        </article>
+
+        <article class="clip" data-reveal data-delay="3">
+          <button class="clip__btn" type="button"
+            data-video="assets/videos/manutention.mp4"
+            data-poster="assets/img/posters/manutention.jpg"
+            data-title="Ton dos n'est pas un outil."
+            data-risk="Manutention manuelle"
+            aria-label="Lire le clip : Manutention manuelle — Ton dos n'est pas un outil">
+            <img class="clip__img" src="assets/img/posters/manutention.jpg" alt="Clip de prévention sur la manutention manuelle" loading="lazy" decoding="async">
+            <span class="clip__shade" aria-hidden="true"></span>
+            <span class="clip__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+            <span class="clip__time">0:06</span>
+            <span class="clip__body">
+              <span class="clip__risk">06 — Manutention</span>
+              <span class="clip__title">Ton dos n'est pas un outil.</span>
+            </span>
+          </button>
+        </article>
+      </div>
+
+      <div class="clips__foot" data-reveal>
+        <p>Ces clips sont offerts aux entreprises accompagnées. Besoin d'un format métier
+        sur mesure&nbsp;? Nous produisons vos propres situations de travail.</p>
+        <a class="btn btn--amber" href="#contact">
+          <span>Commander un clip métier</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MÉTHODE ================= -->
+  <section class="section section--paper" id="methode">
+    <div class="shell">
+      <div class="method">
+        <div class="method__sticky">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>La méthode</p>
+          <h2 class="sec-title" data-reveal data-delay="1">Quatre étapes,<br><em>zéro angle mort.</em></h2>
+          <p class="sec-lead" data-reveal data-delay="2">
+            Un parcours lisible, du premier diagnostic au suivi à 12 mois.
+            Chaque étape produit un livrable concret, utilisable dès le lendemain.
+          </p>
+          <div class="method__media" data-reveal="clip" data-delay="3">
+            <img src="assets/img/echafaudage.jpg" alt="Échafaudage vu en contre-plongée, équipe sécurisée par une ligne de vie" loading="lazy" decoding="async" data-parallax="0.07">
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__dot" aria-hidden="true"></span>
+            <span class="step__num">01</span>
+            <div class="step__body">
+              <h3>Diagnostic sur chantier</h3>
+              <p>Deux heures avec le chef d'entreprise et un compagnon référent. On observe le travail réel, pas la procédure écrite.</p>
+              <span class="step__out">Livrable — Cartographie des risques prioritaires</span>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__dot" aria-hidden="true"></span>
+            <span class="step__num">02</span>
+            <div class="step__body">
+              <h3>Plan d'action ciblé</h3>
+              <p>Trois à cinq actions maximum, chiffrées, avec un responsable et une date. Ce qui compte : que ce soit fait.</p>
+              <span class="step__out">Livrable — Plan d'action 90 jours</span>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__dot" aria-hidden="true"></span>
+            <span class="step__num">03</span>
+            <div class="step__body">
+              <h3>Formation &amp; rituels</h3>
+              <p>Accueil sécurité, causeries de 15 minutes, diffusion des clips 6 s. Le message passe par l'image, pas par la note de service.</p>
+              <span class="step__out">Livrable — Kit d'animation prévention</span>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__dot" aria-hidden="true"></span>
+            <span class="step__num">04</span>
+            <div class="step__body">
+              <h3>Suivi &amp; progrès</h3>
+              <p>Revue à 3, 6 et 12 mois. On mesure, on ajuste, on capitalise. La démarche s'installe au lieu de s'essouffler.</p>
+              <span class="step__out">Livrable — Tableau de bord prévention</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHIFFRES ================= -->
+  <section class="stats" aria-label="Chiffres clés">
+    <div class="stats__bg" aria-hidden="true">
+      <img src="assets/img/grue.jpg" alt="" loading="lazy" decoding="async" data-parallax="0.12">
+    </div>
+    <div class="shell stats__inner">
+      <div class="stat" data-reveal>
+        <span class="stat__num"><span data-count="94">0</span><i>%</i></span>
+        <p class="stat__txt">des entreprises accompagnées constatent une baisse des situations à risque en 12 mois.</p>
+      </div>
+      <div class="stat" data-reveal data-delay="1">
+        <span class="stat__num"><span data-count="6">0</span><i>s</i></span>
+        <p class="stat__txt">la durée d'un clip. Assez court pour être regardé, assez fort pour être retenu.</p>
+      </div>
+      <div class="stat" data-reveal data-delay="2">
+        <span class="stat__num"><span data-count="42">0</span></span>
+        <p class="stat__txt">formateurs et préventeurs de terrain, répartis dans 9 régions.</p>
+      </div>
+      <div class="stat" data-reveal data-delay="3">
+        <span class="stat__num"><span data-count="12">0</span><i>mois</i></span>
+        <p class="stat__txt">d'accompagnement moyen, du diagnostic au bilan annuel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOLUTIONS ================= -->
+  <section class="section section--dark" id="solutions">
+    <span class="glow glow--orange" aria-hidden="true"></span>
+    <div class="shell">
+      <div class="sec-head sec-head--split">
+        <div>
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__line"></span>Nos services</p>
+          <h2 class="sec-title sec-title--light" data-reveal data-delay="1">Des réponses<br><em>concrètes.</em></h2>
+        </div>
+        <div class="sec-head__aside" data-reveal data-delay="2">
+          <p>Quatre portes d'entrée selon votre besoin du moment : un chantier qui démarre,
+          une équipe à former, une TPE à structurer ou un accident à comprendre.</p>
+        </div>
+      </div>
+
+      <div class="solutions">
+        <a class="solution" href="#contact" data-reveal data-tilt>
+          <span class="solution__img"><img src="assets/img/briefing.jpg" alt="Réunion de prévention sur chantier" loading="lazy" decoding="async"></span>
+          <span class="solution__content">
+            <span class="solution__tag">Conseil</span>
+            <h3>Prévention des risques</h3>
+            <p>Document unique, PPSPS, analyse de poste et accompagnement des TPE.</p>
+            <span class="solution__arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+
+        <a class="solution" href="#contact" data-reveal data-tilt data-delay="1">
+          <span class="solution__img"><img src="assets/img/echafaudage.jpg" alt="Formation en hauteur sur échafaudage" loading="lazy" decoding="async"></span>
+          <span class="solution__content">
+            <span class="solution__tag">Formation</span>
+            <h3>Formations terrain</h3>
+            <p>Travail en hauteur, échafaudage, engins, électricité : en situation réelle.</p>
+            <span class="solution__arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+
+        <a class="solution" href="#contact" data-reveal data-tilt data-delay="2">
+          <span class="solution__img"><img src="assets/img/electricite.jpg" alt="Consignation d'une armoire électrique de chantier" loading="lazy" decoding="async"></span>
+          <span class="solution__content">
+            <span class="solution__tag">Audit</span>
+            <h3>Audit &amp; conformité</h3>
+            <p>Vérification des équipements, des protections collectives et des habilitations.</p>
+            <span class="solution__arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+
+        <a class="solution" href="#contact" data-reveal data-tilt data-delay="3">
+          <span class="solution__img"><img src="assets/img/silice.jpg" alt="Découpe de béton avec captage des poussières" loading="lazy" decoding="async"></span>
+          <span class="solution__content">
+            <span class="solution__tag">Animation</span>
+            <h3>Culture prévention</h3>
+            <p>Clips, affiches, causeries et challenges sécurité pour mobiliser les équipes.</p>
+            <span class="solution__arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TÉMOIGNAGES ================= -->
+  <section class="section section--paper quotes" id="temoignages">
+    <div class="shell quotes__inner">
+      <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Ils l'ont vécu</p>
+      <div class="quotes__stage" data-reveal data-delay="1">
+        <div class="quote is-active" data-quote>
+          <blockquote>« On a arrêté de répéter. Les clips passent au bungalow le matin, et le midi
+          les gars en parlent entre eux. C'est ça qui a changé nos réflexes. »</blockquote>
+          <footer>
+            <strong>Notice de démonstration</strong>
+            <span>Exemple de témoignage — à remplacer par vos clients</span>
+          </footer>
+        </div>
+        <div class="quote" data-quote>
+          <blockquote>« Le diagnostic a duré deux heures. Il en est sorti trois actions,
+          pas trente. Six mois après, deux étaient installées dans les habitudes. »</blockquote>
+          <footer>
+            <strong>Notice de démonstration</strong>
+            <span>Exemple de témoignage — à remplacer par vos clients</span>
+          </footer>
+        </div>
+        <div class="quote" data-quote>
+          <blockquote>« Ce qui m'a convaincu, c'est le format : six secondes, une image,
+          un geste. Mes compagnons retiennent mieux qu'une note de service. »</blockquote>
+          <footer>
+            <strong>Notice de démonstration</strong>
+            <span>Exemple de témoignage — à remplacer par vos clients</span>
+          </footer>
+        </div>
+      </div>
+      <div class="quotes__nav" data-reveal data-delay="2">
+        <button class="round-btn" type="button" data-quote-prev aria-label="Témoignage précédent">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5M9 5.5 4.5 10 9 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="quotes__dots" role="tablist" aria-label="Choisir un témoignage">
+          <button class="quotes__dot is-active" type="button" data-quote-dot="0" aria-label="Témoignage 1"></button>
+          <button class="quotes__dot" type="button" data-quote-dot="1" aria-label="Témoignage 2"></button>
+          <button class="quotes__dot" type="button" data-quote-dot="2" aria-label="Témoignage 3"></button>
+        </div>
+        <button class="round-btn" type="button" data-quote-next aria-label="Témoignage suivant">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section contact" id="contact">
+    <div class="contact__bg" aria-hidden="true">
+      <img src="assets/img/harnais.jpg" alt="" loading="lazy" decoding="async" data-parallax="0.08">
+    </div>
+    <div class="shell contact__inner">
+      <div class="contact__copy">
+        <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__line"></span>Parlons de vos chantiers</p>
+        <h2 class="sec-title sec-title--light" data-reveal data-delay="1">
+          Un diagnostic,<br><em>deux heures, chez vous.</em>
+        </h2>
+        <p class="sec-lead sec-lead--light" data-reveal data-delay="2">
+          Gratuit pour les TPE du BTP. Repartez avec une cartographie des risques
+          et un plan d'action à 90 jours — pas un catalogue.
+        </p>
+        <ul class="contact__list" data-reveal data-delay="3">
+          <li><span aria-hidden="true">✓</span> Sans engagement, sur site</li>
+          <li><span aria-hidden="true">✓</span> Avec un préventeur de votre région</li>
+          <li><span aria-hidden="true">✓</span> Livrable remis sous 7 jours</li>
+        </ul>
+      </div>
+
+      <form class="form" id="contactForm" novalidate data-reveal data-delay="2">
+        <div class="form__row">
+          <label class="field">
+            <span>Nom et prénom</span>
+            <input type="text" name="nom" required autocomplete="name" placeholder="Karim Bensalem">
+          </label>
+          <label class="field">
+            <span>Entreprise</span>
+            <input type="text" name="entreprise" required autocomplete="organization" placeholder="BTP Bensalem">
+          </label>
+        </div>
+        <div class="form__row">
+          <label class="field">
+            <span>E-mail</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="contact@entreprise.fr">
+          </label>
+          <label class="field">
+            <span>Téléphone</span>
+            <input type="tel" name="tel" autocomplete="tel" placeholder="06 12 34 56 78">
+          </label>
+        </div>
+        <label class="field">
+          <span>Votre besoin</span>
+          <select name="besoin">
+            <option>Diagnostic prévention</option>
+            <option>Formation terrain</option>
+            <option>Audit &amp; conformité</option>
+            <option>Clips de prévention sur mesure</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Message</span>
+          <textarea name="message" rows="3" placeholder="Nombre de compagnons, type de chantier, échéance…"></textarea>
+        </label>
+        <button class="btn btn--amber btn--full" type="submit">
+          <span>Demander mon diagnostic</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form__note">Formulaire de démonstration — aucune donnée n'est envoyée.</p>
+        <p class="form__ok" id="formOk" role="status" hidden>Merci&nbsp;! Votre demande est enregistrée (démo). Nous revenons vers vous sous 48&nbsp;h ouvrées.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="#accueil">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 3 4.5 7.2v9.1c0 7 4.8 11.3 11.5 13.2 6.7-1.9 11.5-6.2 11.5-13.2V7.2L16 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="m10.6 16.3 3.7 3.7 7.2-7.6" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__txt">PREVENTIS<em>prévention BTP</em></span>
+        </a>
+        <p>Le réflexe prévention, sur chaque chantier.<br>Site de démonstration inspiré de l'univers
+        éditorial de l'OPPBTP — contenus et marque fictifs.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Liens de pied de page">
+        <div>
+          <h4>Organisation</h4>
+          <a href="#approche">Notre approche</a>
+          <a href="#methode">Notre méthode</a>
+          <a href="#solutions">Nos services</a>
+          <a href="#temoignages">Témoignages</a>
+        </div>
+        <div>
+          <h4>Ressources</h4>
+          <a href="#videos">Clips 6 secondes</a>
+          <a href="#contact">Demander un diagnostic</a>
+          <a href="#contact">Devenir partenaire</a>
+          <a href="#contact">Presse</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:contact@preventis.btp">contact@preventis.btp</a>
+          <a href="tel:+33100000000">01 00 00 00 00</a>
+          <span>9 rue des Compagnons<br>75012 Paris</span>
+        </div>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© <span id="year">2026</span> PREVENTIS — Démonstration. Tous droits réservés.</p>
+      <div class="site-footer__legal">
+        <a href="#accueil">Mentions légales</a>
+        <a href="#accueil">Données personnelles</a>
+        <a href="#accueil">Accessibilité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Revenir en haut">
+  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V5M5.5 9 10 4.5 14.5 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- ================= LIGHTBOX VIDÉO ================= -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb__backdrop" data-lb-close></div>
+  <div class="lb__panel" role="document">
+    <button class="lb__close" type="button" data-lb-close aria-label="Fermer la vidéo">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+
+    <div class="lb__player">
+      <video id="lbVideo" class="lb__video" playsinline muted loop preload="metadata"></video>
+      <span class="lb__loading" id="lbLoading" aria-hidden="true"></span>
+    </div>
+
+    <div class="lb__side">
+      <p class="lb__risk" id="lbRisk">01 — Chute d'objet</p>
+      <h3 class="lb__title" id="lbTitle">Le casque, pas une option.</h3>
+      <p class="lb__desc">Format vertical 9:16 — durée 6 secondes.<br>Sous-titres intégrés, lecture sans son possible.</p>
+
+      <div class="lb__controls">
+        <button class="lb__ctrl" type="button" id="lbPlay" aria-label="Mettre en pause">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10M13 5v10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="lb__ctrl" type="button" id="lbMute" aria-label="Activer le son">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8h3l4-3v10l-4-3H4V8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m14 8 3 4m0-4-3 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <span class="lb__count" id="lbCount">1 / 6</span>
+      </div>
+
+      <div class="lb__nav">
+        <button class="lb__arrow" type="button" id="lbPrev" aria-label="Clip précédent">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5M9 5.5 4.5 10 9 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="lb__dots" id="lbDots"></div>
+        <button class="lb__arrow" type="button" id="lbNext" aria-label="Clip suivant">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <a class="btn btn--amber btn--full lb__cta" href="#contact" data-lb-close>
+        <span>Diffuser ces clips chez moi</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

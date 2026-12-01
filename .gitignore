@@ -1,0 +1,11 @@
+# Dépendances & outils locaux (non versionnés)
+node_modules/
+.tmp/
+.venv/
+__pycache__/
+*.pyc
+
+# Artefacts de build
+dist/
+.DS_Store
+Thumbs.db
