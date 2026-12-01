@@ -9,3 +9,7 @@ __pycache__/
 dist/
 .DS_Store
 Thumbs.db
+
+# Archives de livraison générées
+*.zip
+dist/
